@@ -247,19 +247,29 @@ def main():
     mes = sys.argv[1] if len(sys.argv) > 1 else (dt.datetime.now(BRT).replace(day=1) - dt.timedelta(days=1)).strftime("%Y-%m")
     ini, fim = janela(mes)
     equipe = nomes_equipe()
-    pls = pipelines()
-    ops = oportunidades()
+    try:
+        pls = pipelines()
+        ops = oportunidades()
+    except BaseException as e:
+        print("::error title=OPORTUNIDADES::%s: %s" % (type(e).__name__, str(e)[:400]))
+        pls, ops = [], []
     rel = {"mes": mes, "inicio": ini.isoformat(), "fim": fim.isoformat(),
            "gerado_em": dt.datetime.now(BRT).isoformat(timespec="seconds"),
            "oportunidades_lidas": len(ops)}
-    rel["oportunidades"] = bloco_oportunidades(pls, ops, ini, fim, equipe)
-    rel["ligacoes"] = bloco_ligacoes(ligacoes(ini, fim), equipe)
-    rel["funil_por_marco"] = bloco_funil(contatos_do_mes(ini, fim), ops)
+    blocos = {"oportunidades": lambda: bloco_oportunidades(pls, ops, ini, fim, equipe),
+              "ligacoes": lambda: bloco_ligacoes(ligacoes(ini, fim), equipe),
+              "funil_por_marco": lambda: bloco_funil(contatos_do_mes(ini, fim), ops)}
+    for nome, f in blocos.items():
+        try:
+            rel[nome] = f()
+        except BaseException as e:   # SystemExit do ghl() inclusive: um bloco nao derruba os outros
+            rel[nome] = {"erro": "%s: %s" % (type(e).__name__, str(e)[:400])}
+            print("::error title=BLOCO %s::%s" % (nome, rel[nome]["erro"]))
     with open("relatorio_mes.json", "w", encoding="utf-8") as f:
         json.dump(rel, f, ensure_ascii=False, indent=1)
     print("::notice title=LIGACOES %s::%s" % (mes, json.dumps(rel["ligacoes"], ensure_ascii=False)))
     print("::notice title=FUNIL %s::%s" % (mes, json.dumps(rel["funil_por_marco"], ensure_ascii=False)))
-    for nome, p in rel["oportunidades"].items():
+    for nome, p in (rel["oportunidades"].items() if "erro" not in rel["oportunidades"] else []):
         print("::notice title=PIPELINE %s::%s" % (nome[:60], json.dumps(p, ensure_ascii=False)))
     print("::notice title=META %s::%s" % (mes, json.dumps({k: rel[k] for k in ("gerado_em", "oportunidades_lidas")})))
     return 0
