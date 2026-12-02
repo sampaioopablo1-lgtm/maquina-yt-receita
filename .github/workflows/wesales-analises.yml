@@ -13,6 +13,10 @@ on:
         description: "AAAA-MM: em vez da analise semanal, roda o relatorio comercial do mes (so agregados)"
         required: false
         default: ""
+      location:
+        description: "Sub-conta do relatorio do mes (vazio = a dos robos)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -33,7 +37,8 @@ jobs:
       - name: Relatorio do mes (ligacoes, oportunidades por etapa, funil)
         if: ${{ inputs.relatorio_mes }}
         env:
-          GHL_PIT: ${{ secrets.GHL_PIT }}
+          GHL_PIT: ${{ secrets.GHL_PIT_TURBO7 || secrets.GHL_PIT }}
+          GHL_LOCATION: ${{ inputs.location }}
           MES: ${{ inputs.relatorio_mes }}
         working-directory: wesales/tools
         run: python relatorio_mes.py "$MES"

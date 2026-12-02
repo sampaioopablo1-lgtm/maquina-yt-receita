@@ -32,6 +32,10 @@ import os
 import sys
 
 from campos_bant import ghl, LOC
+
+# A sub-conta dos robôs (campos_bant.LOC) foi desativada em nov/2026; o relatório aceita
+# outra pelo ambiente, sem mexer na constante que os robôs usam.
+LOC = (os.environ.get("GHL_LOCATION") or "").strip() or LOC
 from analises_semanais import F, ETAPAS, TESTE, num
 
 BRT = dt.timezone(dt.timedelta(hours=-3))
