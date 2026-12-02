@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: "19 10 * * 1"
   workflow_dispatch:
+    inputs:
+      relatorio_mes:
+        description: "AAAA-MM: em vez da analise semanal, roda o relatorio comercial do mes (so agregados)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -21,6 +26,14 @@ jobs:
         with:
           python-version: "3.12"
       - name: Analises
+        if: ${{ !inputs.relatorio_mes }}
         env:
           GHL_PIT: ${{ secrets.GHL_PIT }}
         run: python wesales/tools/analises_semanais.py --tarefa
+      - name: Relatorio do mes (ligacoes, oportunidades por etapa, funil)
+        if: ${{ inputs.relatorio_mes }}
+        env:
+          GHL_PIT: ${{ secrets.GHL_PIT }}
+          MES: ${{ inputs.relatorio_mes }}
+        working-directory: wesales/tools
+        run: python relatorio_mes.py "$MES"
