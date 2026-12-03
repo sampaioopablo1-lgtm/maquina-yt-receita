@@ -35,7 +35,7 @@ ondas, parando assim que o alvo é atingido.
 | zapimoveis.com.br | Sim — `advertiser.phoneNumbers`/`license` | dentro |
 | vivareal.com.br | Sim — mesmo parser da Grupo Zap (`glue-api`) | dentro |
 | chavesnamao.com.br | Sim — `advertiser.phones.{cellphone,landline}` e, melhor que os outros dois, `advertiser.type` ("PJ"/"PF") direto | dentro |
-| olx.com.br | **Não.** O card da listagem não traz telefone nem anunciante, só `professionalAd: bool`. Telefone só sai na página do anúncio (PDP), que cobra 1 crédito por imóvel — ~30x mais caro que 1 crédito por 30 imóveis do PLP. | fora, decisão documentada, não esquecimento |
+| olx.com.br | **Não.** O card da listagem não traz telefone nem anunciante, só `professionalAd: bool`. | **dentro desde 03/12/2026**, pelo ScrapingAnt e não pela GeckoAPI — ver "Funil de custo" |
 
 `businessType` sempre vai minúsculo (`sale`/`rent`) — a validação da GeckoAPI
 rejeita `"RENTAL"` com 400; `"SALE"` maiúsculo passa por coincidência de
@@ -213,3 +213,44 @@ estourada — isso é limite operacional do captador, não falta de dado.
 | `alvo` | 30 | quantos particulares manter em estoque antes de parar de gastar crédito (teto 5000) |
 | `maxPaginas` | 8 | cursores lidos nesta chamada (teto 40) |
 | `concorrencia` | 4 | cursores disparados em paralelo por onda (teto 8) |
+
+## Funil de custo (v4, 03/12/2026)
+
+Pedido do usuário: "combinar com uso futuro do GeckoAPI, e assim gastar bem
+menos crédito". Cada cursor desce um degrau só quando o de cima falha:
+
+| Degrau | Fonte | Custo | Portais |
+|---|---|---|---|
+| 1 | HTTP direto ao portal | zero | chavesnamao.com.br (listagem + página do anúncio, com PF/PJ e telefone); zapimoveis/vivareal pela glue-api (telefone, CRECI, `contractType` OWNER) |
+| 2 | ScrapingAnt, plano gratuito | 1 de 10.000 créditos/mês por página | olx.com.br — listagem `?f=p` (só particular) + página do anúncio (nome e telefone escrito no texto) |
+| 3 | GeckoAPI | crédito pago | listagem dos portais quando o degrau 1 falhou (429/403 da Cloudflare); PDP da OLX só de particular SEM telefone no texto, com teto `maxGeckoPdp` |
+
+Medido antes de escrever (galpões, SJC/Jacareí/Caçapava/Taubaté): Chaves na
+Mão entregou 1.004 anúncios + 1.004 detalhes com zero crédito; a glue-api
+respondeu até tomar 429; a OLX inteira da região (165 anúncios comerciais de
+particular) custou ~80 créditos do ScrapingAnt; dos 9 galpões novos de dono,
+2 tinham telefone no texto — os outros 7 seriam os ÚNICOS créditos GeckoAPI.
+
+O retorno separa `custo.gratis`, `custo.scrapingant` e `custo.gecko`;
+`creditos` continua existindo e passou a significar só GeckoAPI.
+
+**Para ligar:**
+
+1. aplicar `20261203_captacao_funil_gratis_antes_da_gecko.sql` (coluna
+   `olx_caminho`, cursores da OLX, classificador com o sinal do portal);
+2. no SQL Editor, guardar a chave do ScrapingAnt — nunca em arquivo:
+   `insert into integracao_credenciais (chave, valor) values ('scrapingant_api_key', '<chave>');`
+3. deploy da function e uma execução com `{"alvo":5,"maxPaginas":4}`,
+   conferindo `custo` e `por_degrau` no retorno.
+
+**Não medido, e vai dito:** (a) se os portais respondem do IP da Edge Function
+como responderam do sandbox da sessão; (b) o formato da resposta da PDP da
+GeckoAPI para a OLX — o parser tenta os campos dos outros portais e, sem
+achar, devolve sem telefone em vez de quebrar; (c) o `olx_caminho` só foi
+medido para SJC e Jacareí — cursor da OLX sem caminho fica desligado, porque
+o caminho errado cai na busca do Brasil inteiro (medido).
+
+| Campo novo do body | Padrão | Uso |
+|---|---|---|
+| `maxGeckoPdp` | 5 | teto de PDPs da OLX pagas na GeckoAPI por execução (0 desliga) |
+| `tempoMaxMs` | 110000 | prazo da execução; para de abrir página nova depois dele |
