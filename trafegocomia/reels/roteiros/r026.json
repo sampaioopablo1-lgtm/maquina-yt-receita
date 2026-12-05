@@ -1,0 +1,11 @@
+{
+ "slug": "r026-briefing-do-designer",
+ "cenas": [
+  {"nar": "O designer entregou o criativo e não era nada do que você pediu? O problema foi o briefing.", "head": "O PROBLEMA FOI O [BRIEFING]", "emoji": "🎨", "tag": "PROMPT PRONTO"},
+  {"nar": "Briefing de uma linha vira criativo de adivinhação.", "head": "UMA LINHA = [ADIVINHAÇÃO]", "emoji": "🤷"},
+  {"nar": "Cola isso na IA antes de chamar o designer.", "head": "O PROMPT", "chat": [{"de": "voce", "txt": "Monte um briefing de criativo para [produto] e [público]: objetivo, gancho, texto da arte, formato e o que NÃO pode aparecer."}, {"de": "ia", "txt": "Briefing pronto em tópicos, do objetivo às restrições."}], "nota": "ilustração"},
+  {"nar": "O que mais evita retrabalho é a parte do que não pode aparecer.", "head": "O QUE NÃO PODE [APARECER]", "emoji": "🚫"},
+  {"nar": "Você revisa, ajusta com o que conhece do cliente e envia.", "head": "REVISA E [ENVIA]", "list": ["Objetivo", "Gancho", "Texto da arte", "Formato", "Restrições"]},
+  {"nar": "Salva esse prompt pro próximo pedido de criativo.", "head": "SALVA PRO [PRÓXIMO]", "pill": "SALVA", "emoji": "🔖"}
+ ]
+}
