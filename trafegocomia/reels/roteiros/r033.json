@@ -1,0 +1,11 @@
+{
+ "slug": "r033-primeira-conta-do-dia",
+ "cenas": [
+  {"nar": "Qual conta você abre primeiro de manhã? Se é a do cliente que mais reclama, a ordem está errada.", "head": "A ORDEM ESTÁ [ERRADA]", "emoji": "☀️", "tag": "ROTINA DO GESTOR"},
+  {"nar": "Quem grita mais nem sempre é quem tem mais em risco.", "head": "GRITO ≠ [RISCO]", "emoji": "📣"},
+  {"nar": "Comece pela conta que mais gasta por dia. É onde um problema custa mais por hora.", "head": "COMECE PELA QUE MAIS [GASTA]", "emoji": "💸"},
+  {"nar": "Em cada conta, três olhadas rápidas.", "head": "TRÊS OLHADAS", "list": ["Gasto de ontem bateu com o planejado?", "Algum anúncio reprovado?", "O resultado de ontem caiu fora do normal?"]},
+  {"nar": "Se nada acendeu, segue pra próxima. Mexer sem motivo também custa.", "head": "SEM ALERTA, [SEGUE]", "emoji": "✅"},
+  {"nar": "Manda pro colega que começa o dia apagando incêndio.", "head": "MANDA PRO [COLEGA]", "pill": "COMPARTILHA", "emoji": "📤"}
+ ]
+}
