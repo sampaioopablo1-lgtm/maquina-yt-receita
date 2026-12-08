@@ -1,0 +1,11 @@
+{
+ "slug": "r035-biblioteca-tempo-ativo",
+ "cenas": [
+  {"nar": "Na Biblioteca de Anúncios, a informação mais útil não é o criativo. É há quanto tempo ele está rodando.", "head": "OLHE HÁ QUANTO [TEMPO]", "emoji": "📚", "tag": "BIBLIOTECA DE ANÚNCIOS"},
+  {"nar": "Anúncio que ninguém para de veicular costuma ser anúncio que paga a conta.", "head": "NINGUÉM PARA O QUE [PAGA]", "emoji": "💰"},
+  {"nar": "Anúncio novo pode ser só um teste que vai morrer semana que vem.", "head": "NOVO PODE SER [TESTE]", "emoji": "🧪"},
+  {"nar": "Na pesquisa do concorrente do cliente, separe três coisas.", "head": "SEPARE ASSIM", "list": ["Os que rodam há mais tempo", "Os que têm várias versões", "A oferta que se repete"]},
+  {"nar": "É indício, não prova. Mas é um indício que custa zero.", "head": "INDÍCIO, NÃO [PROVA]", "emoji": "🔍"},
+  {"nar": "Segue pra mais jeitos de usar a Biblioteca de Anúncios.", "head": "SEGUE PRA [MAIS]", "pill": "SEGUE", "emoji": "➡️"}
+ ]
+}
