@@ -1,0 +1,11 @@
+{
+ "slug": "r036-mudou-tudo-de-uma-vez",
+ "cenas": [
+  {"nar": "A campanha caiu e você trocou criativo, público e verba no mesmo dia? Esse erro custa caro.", "head": "MUDOU [TUDO] DE UMA VEZ?", "emoji": "🔀", "tag": "ERRO QUE CUSTA"},
+  {"nar": "Se melhorar, você não sabe o que funcionou. Se piorar, também não.", "head": "NÃO SABE O QUE [FUNCIONOU]", "emoji": "❓"},
+  {"nar": "Cada mudança junto apaga o aprendizado das outras.", "head": "UMA APAGA A [OUTRA]", "emoji": "🧽"},
+  {"nar": "Faça uma mudança por vez e anote.", "head": "UMA POR VEZ", "list": ["O que mudou", "Quando mudou", "O que esperava ver"]},
+  {"nar": "Demora mais, mas no fim você sabe por que o número mexeu.", "head": "VOCÊ SABE O [PORQUÊ]", "emoji": "✅"},
+  {"nar": "Salva pra lembrar antes de mexer na próxima campanha.", "head": "SALVA PRA [LEMBRAR]", "pill": "SALVA", "emoji": "🔖"}
+ ]
+}
