@@ -1,0 +1,12 @@
+{
+ "slug": "r025-criativo-que-funciona-cansa",
+ "cenas": [
+  {"nar": "Mito ou verdade: se o criativo está funcionando, não precisa trocar?", "head": "FUNCIONA, [NÃO TROCA?]", "emoji": "🔁", "tag": "MITO OU VERDADE"},
+  {"nar": "Mito. Todo criativo cansa. A mesma pessoa vê de novo e para de reagir.", "head": "TODO CRIATIVO [CANSA]", "emoji": "😴"},
+  {"nar": "O sinal aparece junto: frequência subindo e resultado caindo, sem você ter mexido em nada.", "head": "O [SINAL]", "list": ["Frequência subindo", "Resultado caindo", "Nada mudou na conta"]},
+  {"nar": "Quando o sinal chega, o reserva já deveria estar pronto.", "head": "RESERVA [PRONTO]", "emoji": "🎬"},
+  {"nar": "Variação do mesmo ângulo primeiro. Ângulo novo depois.", "head": "VARIAÇÃO, DEPOIS [ÂNGULO]", "emoji": "🧩"},
+  {"nar": "Criativo bom não é pra sempre. É pra até cansar.", "head": "ATÉ [CANSAR]", "emoji": "⏳"},
+  {"nar": "Comenta RESERVA se você já tem o próximo criativo pronto.", "head": "COMENTA [RESERVA]", "pill": "COMENTA", "emoji": "💬"}
+ ]
+}

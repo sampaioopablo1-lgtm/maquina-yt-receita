@@ -1,0 +1,11 @@
+{
+ "slug": "r034-mito-whatsapp-lead-quente",
+ "cenas": [
+  {"nar": "Mito ou verdade: campanha de mensagem no WhatsApp traz lead mais quente que formulário?", "head": "MITO OU [VERDADE]?", "emoji": "💬", "tag": "MITO OU VERDADE"},
+  {"nar": "Depende do que acontece depois que a mensagem chega.", "head": "DEPENDE DO [DEPOIS]", "emoji": "⏱️"},
+  {"nar": "Mensagem sem resposta rápida esfria mais rápido que formulário guardado.", "head": "SEM RESPOSTA, [ESFRIA]", "emoji": "🧊"},
+  {"nar": "Antes de escolher, pergunte ao cliente três coisas.", "head": "PERGUNTE ANTES", "list": ["Quem responde o WhatsApp?", "Em quanto tempo responde?", "O que acontece fora do horário?"]},
+  {"nar": "Se ninguém responde na hora, o problema não é o anúncio.", "head": "O PROBLEMA NÃO É O [ANÚNCIO]", "emoji": "🔍"},
+  {"nar": "Comenta MITO ou VERDADE: qual traz lead melhor nas suas contas?", "head": "COMENTA [MITO] OU [VERDADE]", "pill": "COMENTA", "emoji": "💬"}
+ ]
+}
