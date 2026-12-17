@@ -1,0 +1,11 @@
+{
+ "slug": "r029-mito-publico-amplo",
+ "cenas": [
+  {"nar": "Mito ou verdade: público aberto é sempre melhor que público segmentado?", "head": "MITO OU [VERDADE]?", "emoji": "🎯", "tag": "MITO OU VERDADE"},
+  {"nar": "Depende. E o que decide não é a regra da moda, é a sua conta.", "head": "DEPENDE DA [SUA CONTA]", "emoji": "⚖️"},
+  {"nar": "Público aberto precisa de criativo que já filtra quem é cliente.", "head": "O CRIATIVO [FILTRA]", "emoji": "🧲"},
+  {"nar": "Se o anúncio fala com todo mundo, ele traz qualquer um.", "head": "FALA COM TODOS = [QUALQUER UM]", "emoji": "📢"},
+  {"nar": "Antes de abrir o público, confira três coisas.", "head": "CONFIRA ANTES", "list": ["O gancho nomeia quem é o cliente", "A conta já tem conversões registradas", "Você vai comparar com o segmentado, lado a lado"]},
+  {"nar": "Comenta MITO ou VERDADE: o que você viu na sua conta?", "head": "COMENTA [MITO] OU [VERDADE]", "pill": "COMENTA", "emoji": "💬"}
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "slug": "r037-curto-cpm-alto",
+ "cenas": [
+  {"nar": "CPM subiu? Não mexe ainda.", "head": "CPM [SUBIU]?", "emoji": "📈", "tag": "MITO OU VERDADE"},
+  {"nar": "Olha o custo por resultado. Se ele não subiu, está tudo bem.", "head": "OLHA O [CUSTO POR RESULTADO]", "emoji": "👀"},
+  {"nar": "Salva pra próxima vez.", "head": "SALVA", "pill": "SALVA", "emoji": "🔖"}
+ ]
+}
