@@ -1,0 +1,5 @@
+{"slug":"r042-excluir-quem-comprou","cenas":[
+ {"nar":"Seu anúncio de venda ainda aparece pra quem já comprou?","head":"QUEM JÁ [COMPROU]?","emoji":"🛒","tag":"ERRO QUE CUSTA"},
+ {"nar":"Você paga pra mostrar a oferta a quem não vai comprar de novo, e ainda irrita o cliente.","head":"VERBA NO [LUGAR ERRADO]","emoji":"💸"},
+ {"nar":"Antes de subir, confere a exclusão no público.","head":"CONFERE A [EXCLUSÃO]","list":["Lista de compradores","Evento de compra do pixel","Público atualizado"]},
+ {"nar":"Segue pra mais erro que dá pra evitar antes de gastar.","head":"SEGUE","pill":"SEGUE","emoji":"➕"}]}
