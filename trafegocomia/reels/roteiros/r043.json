@@ -1,0 +1,5 @@
+{"slug":"r043-versoes-do-concorrente","cenas":[
+ {"nar":"Achou o anúncio do concorrente na Biblioteca? Olha quantas versões dele estão ativas.","head":"QUANTAS [VERSÕES]?","emoji":"🔎","tag":"BIBLIOTECA DE ANÚNCIOS"},
+ {"nar":"Várias versões ao mesmo tempo quase sempre é teste rodando.","head":"É [TESTE] RODANDO","emoji":"🧪"},
+ {"nar":"Compara o que muda entre elas.","head":"O QUE [MUDA]?","list":["O gancho","A imagem","A oferta"]},
+ {"nar":"O que muda é o que ele está testando. Segue pra mais leitura de anúncio.","head":"SEGUE","pill":"SEGUE","emoji":"➕"}]}
