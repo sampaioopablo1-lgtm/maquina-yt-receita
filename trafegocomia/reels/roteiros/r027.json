@@ -1,0 +1,11 @@
+{
+ "slug": "r027-relatorio-comentado",
+ "cenas": [
+  {"nar": "Você manda o relatório pro cliente e ele responde: e aí, isso é bom ou ruim?", "head": "ISSO É BOM OU [RUIM]?", "emoji": "📊", "tag": "OPERACIONAL VS IA"},
+  {"nar": "Tabela sem leitura vira pergunta no seu WhatsApp.", "head": "TABELA SEM [LEITURA]", "emoji": "📱"},
+  {"nar": "No operacional, você escreve o comentário do zero toda semana.", "head": "DO ZERO, TODA [SEMANA]", "emoji": "⏳"},
+  {"nar": "Com IA, você cola os números da semana e pede a leitura.", "head": "COLA E PEDE A [LEITURA]", "chat": [{"de": "voce", "txt": "Com estes números da semana, escreva 3 frases pro cliente: o que melhorou, o que piorou e o que vou testar."}, {"de": "ia", "txt": "Três frases, na linguagem do cliente."}], "nota": "ilustração"},
+  {"nar": "Você confere se a leitura bate com o que aconteceu na conta e ajusta.", "head": "VOCÊ [CONFERE]", "list": ["Melhorou", "Piorou", "Próximo teste"]},
+  {"nar": "Segue o perfil pra ver o próximo processo que a IA encurta.", "head": "SEGUE PRO [PRÓXIMO]", "pill": "SEGUE", "emoji": "➡️"}
+ ]
+}
