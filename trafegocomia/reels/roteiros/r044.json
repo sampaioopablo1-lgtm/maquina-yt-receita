@@ -1,0 +1,5 @@
+{"slug":"r044-antes-de-duplicar","cenas":[
+ {"nar":"Vai duplicar uma campanha que deu certo pra outro cliente? Confere três coisas antes.","head":"ANTES DE [DUPLICAR]","emoji":"📋","tag":"CHECKLIST"},
+ {"nar":"Pixel e evento do cliente novo, não do antigo.","head":"PIXEL [CERTO]","emoji":"🎯"},
+ {"nar":"Público e região do negócio dele, e link e UTM trocados.","head":"CONFERE","list":["Pixel e evento","Público e região","Link e UTM"]},
+ {"nar":"Salva pra conferir antes da próxima duplicação.","head":"SALVA","pill":"SALVA","emoji":"🔖"}]}
