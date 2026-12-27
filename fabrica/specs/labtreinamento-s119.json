@@ -1,0 +1,82 @@
+{
+ "slug": "labtreinamento-s119",
+ "pacote": "labtreinamento-s119",
+ "idioma": "pt-BR",
+ "voz": "pt-BR-ThalitaMultilingualNeural",
+ "trilha": "Inspired",
+ "longo_existente": "StQNFMdpGdk",
+ "longo": [],
+ "thumb": {
+  "l1": "Quem erra",
+  "l2": "fica sozinho?"
+ },
+ "paleta": {
+  "bg": "#0E1117",
+  "ink": "#EEF1F5",
+  "c1": "#3DDBD9",
+  "c2": "#1E2430",
+  "red": "#FF5A5F",
+  "ok": "#3CCB7F",
+  "panel": "#161B24",
+  "mut": "#8B95A5",
+  "acc": "#3DDBD9"
+ },
+ "short": [
+  {
+   "layout": "titulo",
+   "kicker": "Quem erra fica sozinho?",
+   "sub": "o teste do apoio",
+   "nar": "Onde você trabalha, quem erra fica sozinho?"
+  },
+  {
+   "layout": "item",
+   "kicker": "Uma pergunta só",
+   "sub": "mede o apoio da chefia",
+   "nar": "Esse é o teste mais simples de apoio."
+  },
+  {
+   "layout": "barras",
+   "kicker": "Duas respostas possíveis",
+   "barras": [
+    {
+     "rot": "O time resolve",
+     "v": 100
+    },
+    {
+     "rot": "Fica sozinho",
+     "v": 100
+    }
+   ],
+   "nar": "Ou o time resolve, ou alguém carrega sozinho."
+  },
+  {
+   "layout": "lista",
+   "kicker": "Onde olhar",
+   "itens": [
+    "O último erro",
+    "Quem ajudou",
+    "Quem ficou com ele"
+   ],
+   "nar": "Lembre do último erro e de quem ficou com ele."
+  },
+  {
+   "layout": "titulo",
+   "kicker": "Isso é risco",
+   "sub": "não é o seu temperamento",
+   "nar": "Falta de apoio é risco, não é temperamento."
+  },
+  {
+   "layout": "item",
+   "kicker": "Vira linha no inventário",
+   "sub": "com situação e fonte",
+   "nar": "Ela entra no inventário como situação."
+  },
+  {
+   "layout": "cta",
+   "kicker": "LabTreinamento",
+   "sub": "inscreva-se",
+   "nar": "Segue pra mais sobre pressão no trabalho."
+  }
+ ],
+ "copy": "# labtreinamento-s119\n\n## TITULO\nQuem erra fica sozinho com o erro? O teste mais simples de apoio no trabalho\n\n## TITULO SHORT\nQuem erra fica sozinho?\n\n## DESCRICAO\nExiste uma pergunta que diz muito sobre um lugar de trabalho e cabe numa linha: quando alguém erra, o time resolve junto ou a pessoa fica sozinha com o problema? É o teste mais simples de apoio da chefia, e não precisa de questionário nem de pesquisa para começar a responder.\n\nPara usar o teste, lembre do último erro que aconteceu perto de você. Repare em duas coisas: quem ajudou a resolver e quem ficou com ele no fim. Se a resposta for sempre a mesma pessoa carregando o erro sozinha, o que aparece ali não é um traço de personalidade de ninguém. É a forma como o trabalho está organizado.\n\nFalta de apoio entra na lista dos riscos psicossociais que a norma de gerenciamento de riscos manda tratar como qualquer outro risco do trabalho. Ela fica ao lado de carga, autonomia, clareza de papéis, reconhecimento e violência. Ou seja, quem sente o peso de errar sozinho não está sendo sensível demais: está descrevendo uma situação que pode ser registrada e corrigida.\n\nE o registro é o caminho. A situação entra no inventário como fato observado, com a fonte de onde veio e a data, e não como impressão. É assim que ela deixa de ser uma queixa e vira algo que alguém precisa responder.\n\nEste canal fala de segurança, saúde no trabalho, carreira e de aguentar a pressão de construir a vida. Se isso te serve, se inscreva.\n\n## COMENTARIO FIXADO\nO teste do apoio cabe numa pergunta: quando alguém erra, o time resolve junto ou a pessoa fica sozinha? Pense no último erro do seu trabalho. Quem ficou com ele?\n\n## FONTES\nLongo de origem: `StQNFMdpGdk` (pacote `labtreinamento-002`, 87 capítulos, riscos psicossociais na NR-1).\nCapítulos levados: 21 (os fatores da relação) e 22 (apoio da chefia), com o 26 (aba Inventário) de apoio.\nCapítulo 22: \"Apoio se mede por um teste simples. Quando alguém erra, o time resolve junto ou a pessoa fica sozinha com o problema?\"\nCapítulo 21: \"Os outros três vêm da relação. O apoio que existe quando algo dá errado. O reconhecimento do que foi feito. E a violência.\"\nOs três estavam LIVRES e nenhum aparece na lista de declarados por irmão ([35, 41, 44, 78, 79, 80]), lida pelo `relato_dos_livres`.\n\n## FAMILIA DE ENTRADA ERRADA\nERRO CARREGADO SOZINHO LIDO COMO TEMPERAMENTO — tratar a falta de apoio quando algo dá errado como traço da pessoa, quando ela é um fator de risco da organização do trabalho, que se registra como situação. Pauta nova pedida pelo dono em 27/12 (aguentar a pressão). Nenhum irmão desta origem toca o capítulo 22.\n\n## AVISO SOBRE OS NUMEROS\nZERO NÚMERO SOBRE O MUNDO e zero numeral falado. As barras da cena 3 saem com altura IGUAL de propósito: são as duas respostas possíveis, não proporção de nada, e não são faladas.\n\n## HASHTAGS\n#saudenotrabalho #nr1 #riscopsicossocial\n\n## TAGS\napoio no trabalho, risco psicossocial, nr1, chefia, pressao no trabalho, saude mental no trabalho, seguranca do trabalho, carreira\n\n## CONFIGURACOES DO STUDIO\nprivacyStatus: public\ncategoryId: 27\nmadeForKids: false\ndefaultLanguage: pt-BR\n\n## MUSICA / LICENCA\nTrilha: Inspired (Kevin MacLeod, incompetech.com), licenca Creative Commons Attribution 4.0.\n"
+}
