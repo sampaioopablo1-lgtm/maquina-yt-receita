@@ -107,3 +107,5 @@
 {"arquivo": "short.mp4", "desvio_do_alvo": 0.0, "job": "120610309069", "lra": 3.1, "lufs": -14.0, "pacote": "kolejny-poziom-s103", "pico_dbtp": -2.7, "run": "40010768173", "silencios": [], "tinha_veredito": true}
 {"arquivo": "short.mp4", "desvio_do_alvo": 0.3, "job": "120633726166", "lra": 4.4, "lufs": -13.7, "pacote": "epomeno-epipedo-s103", "pico_dbtp": -1.4, "run": "40017630067", "silencios": [], "tinha_veredito": true}
 {"arquivo": "short.mp4", "desvio_do_alvo": 0.0, "job": "120663539080", "lra": 2.7, "lufs": -14.0, "pacote": "kolejny-poziom-s104", "pico_dbtp": -3.0, "run": "40026377191", "silencios": [], "tinha_veredito": true}
+{"arquivo": "short.mp4", "desvio_do_alvo": 0.0, "job": "161208106597", "lra": 2.0, "lufs": -14.0, "pacote": "labtreinamento-s118", "pico_dbtp": -3.4, "run": "52134253562", "silencios": [], "tinha_veredito": true}
+{"arquivo": "short.mp4", "desvio_do_alvo": 0.1, "job": "161208106593", "lra": 1.6, "lufs": -13.9, "pacote": "labtreinamento-s119", "pico_dbtp": -3.5, "run": "52134253562", "silencios": [], "tinha_veredito": true}
