@@ -1,0 +1,6 @@
+{"slug":"r048-antes-do-orcamento","cenas":[
+ {"nar":"Vai mexer no orçamento hoje? Confere três coisas antes.","head":"VAI MEXER NO [ORÇAMENTO]?","emoji":"💰","tag":"CHECKLIST"},
+ {"nar":"Primeiro: quando foi a última mudança. Mexer toda hora não deixa o resultado assentar.","head":"1. ÚLTIMA [MUDANÇA]","emoji":"📅"},
+ {"nar":"Segundo: o conjunto ainda está em aprendizado? Mudança grande pode reiniciar.","head":"2. ESTÁ EM [APRENDIZADO]?","emoji":"🔄"},
+ {"nar":"Terceiro: anote o que mudou e por quê, pra comparar depois.","head":"3. [ANOTE] O MOTIVO","emoji":"📝"},
+ {"nar":"Salva pra conferir na próxima vez que bater a vontade de mexer.","head":"SALVA","pill":"SALVA","emoji":"📌"}]}

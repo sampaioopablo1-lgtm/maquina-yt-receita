@@ -1,0 +1,11 @@
+{
+ "slug": "r028-ctr-em-30s",
+ "cenas": [
+  {"nar": "CTR alto e venda nenhuma? Então você leu o CTR sozinho.", "head": "CTR [SOZINHO] ENGANA", "emoji": "🖱️", "tag": "MÉTRICA EM 30S"},
+  {"nar": "CTR é quantas pessoas clicaram, dividido por quantas viram o anúncio.", "head": "CLIQUES ÷ [IMPRESSÕES]", "emoji": "➗"},
+  {"nar": "Ele mede se o anúncio chamou atenção. Não mede se a pessoa comprou.", "head": "MEDE [ATENÇÃO], NÃO VENDA", "emoji": "👀"},
+  {"nar": "Gancho curioso demais traz clique de quem nunca ia comprar.", "head": "CLIQUE [CURIOSO]", "emoji": "🎣"},
+  {"nar": "Por isso, leia o CTR junto com o que acontece depois do clique.", "head": "LEIA [JUNTO]", "list": ["CTR", "Conversão da página", "Custo por resultado"]},
+  {"nar": "Manda pra quem ainda comemora CTR sem olhar a venda.", "head": "MANDA PRA [ELE]", "pill": "COMPARTILHA", "emoji": "📤"}
+ ]
+}

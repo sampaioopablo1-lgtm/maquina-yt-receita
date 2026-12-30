@@ -1,0 +1,11 @@
+{
+ "slug": "r031-checklist-cliente-novo",
+ "cenas": [
+  {"nar": "Pegou cliente novo? Antes de subir a primeira campanha, confere isso.", "head": "CLIENTE [NOVO]?", "emoji": "🤝", "tag": "CHECKLIST"},
+  {"nar": "Pular essa conferência é como a primeira semana vira retrabalho.", "head": "PRIMEIRA SEMANA = [RETRABALHO]", "emoji": "🔁"},
+  {"nar": "Acesso à conta de anúncios e à página, com o seu perfil, não com a senha do cliente.", "head": "ACESSO [CERTO]", "emoji": "🔑"},
+  {"nar": "Pixel ou evento disparando na página de obrigado.", "head": "EVENTO [DISPARANDO]", "emoji": "📍"},
+  {"nar": "E por escrito: qual é a meta, qual é a verba e quem aprova o criativo.", "head": "COMBINADO [POR ESCRITO]", "list": ["Meta do mês", "Verba", "Quem aprova o criativo"]},
+  {"nar": "Salva esse checklist pro próximo cliente que entrar.", "head": "SALVA PRO [PRÓXIMO]", "pill": "SALVA", "emoji": "🔖"}
+ ]
+}

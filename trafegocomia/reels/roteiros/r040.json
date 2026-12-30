@@ -1,0 +1,5 @@
+{"slug":"r040-janela-de-mensagens","cenas":[
+ {"nar":"Responde cliente no WhatsApp a cada notificação e o dia acaba sem você abrir uma campanha?","head":"O DIA [SUMIU]?","emoji":"📱","tag":"ROTINA DO GESTOR"},
+ {"nar":"Marca dois horários fixos pra responder mensagem e avisa os clientes.","head":"DOIS HORÁRIOS [FIXOS]","list":["Fim da manhã","Fim da tarde","Urgência por ligação"]},
+ {"nar":"No resto do tempo, a notificação fica desligada e você trabalha nas contas.","head":"O RESTO É [CONTA]","emoji":"🔕"},
+ {"nar":"Segue pra mais rotina de quem cuida de vários clientes.","head":"SEGUE","pill":"SEGUE","emoji":"➕"}]}

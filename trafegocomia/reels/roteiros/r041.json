@@ -1,0 +1,5 @@
+{"slug":"r041-padrao-de-nome","cenas":[
+ {"nar":"Abre a conta do cliente e não sabe o que é cada campanha pelo nome?","head":"QUE CAMPANHA [É ESSA]?","emoji":"🗂️","tag":"OPERACIONAL VS IA"},
+ {"nar":"Cola a lista de nomes na IA e pede um padrão único.","head":"PEDE UM [PADRÃO]","list":["Objetivo","Público","Oferta","Data"]},
+ {"nar":"Ela devolve os nomes novos prontos. Você só confere e troca.","head":"VOCÊ SÓ [CONFERE]","emoji":"✅"},
+ {"nar":"Salva pra organizar a próxima conta que pegar.","head":"SALVA","pill":"SALVA","emoji":"🔖"}]}

@@ -1,0 +1,11 @@
+{
+ "slug": "r030-pausou-no-dia-ruim",
+ "cenas": [
+  {"nar": "O custo por resultado subiu num dia e você pausou o conjunto? Esse erro custa caro.", "head": "PAUSOU NO [DIA RUIM]?", "emoji": "⏸️", "tag": "ERRO QUE CUSTA"},
+  {"nar": "Um dia é pouco dado para julgar um conjunto.", "head": "UM DIA É [POUCO]", "emoji": "📅"},
+  {"nar": "Quando você pausa e liga de novo, a entrega recomeça do zero.", "head": "RECOMEÇA DO [ZERO]", "emoji": "🔄"},
+  {"nar": "Antes de pausar, olhe a janela certa.", "head": "OLHE A [JANELA]", "list": ["Os últimos dias, não só hoje", "Quantos resultados entraram", "Se algo mudou na conta ou na página"]},
+  {"nar": "Se a página caiu ou o pixel parou, o problema não é o conjunto.", "head": "O PROBLEMA PODE SER [OUTRO]", "emoji": "🔍"},
+  {"nar": "Segue o perfil pra não cair no próximo erro que custa caro.", "head": "SEGUE PRO [PRÓXIMO]", "pill": "SEGUE", "emoji": "➡️"}
+ ]
+}

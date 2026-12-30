@@ -1,0 +1,8 @@
+{
+ "slug": "r038-curto-frequencia",
+ "cenas": [
+  {"nar": "Frequência subindo? Olha o resultado antes de culpar o criativo.", "head": "FREQUÊNCIA [SUBINDO]?", "emoji": "🔁", "tag": "MÉTRICA EM 30S"},
+  {"nar": "Se o custo por resultado subiu junto, é hora de criativo novo.", "head": "SUBIU [JUNTO]? TROCA", "emoji": "🎨"},
+  {"nar": "Segue pra próxima métrica.", "head": "SEGUE", "pill": "SEGUE", "emoji": "➡️"}
+ ]
+}

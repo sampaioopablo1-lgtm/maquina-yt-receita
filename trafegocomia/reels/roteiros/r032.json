@@ -1,0 +1,11 @@
+{
+ "slug": "r032-resumo-da-call",
+ "cenas": [
+  {"nar": "Saiu da call com o cliente e esqueceu metade do que ficou combinado?", "head": "ESQUECEU O [COMBINADO]?", "emoji": "📞", "tag": "PROMPT PRONTO"},
+  {"nar": "Combinado que não está escrito vira discussão no fim do mês.", "head": "NÃO ESCRITO = [DISCUSSÃO]", "emoji": "⚠️"},
+  {"nar": "Cola suas anotações soltas na IA e pede o resumo.", "head": "O PROMPT", "chat": [{"de": "voce", "txt": "Com estas anotações da call, escreva um resumo pro cliente: o que decidimos, quem faz o quê e até quando."}, {"de": "ia", "txt": "Resumo em tópicos, pronto pra enviar."}], "nota": "ilustração"},
+  {"nar": "Você confere se bate com o que foi dito e corrige o que a IA entendeu errado.", "head": "VOCÊ [CONFERE]", "list": ["Decisões", "Responsável", "Prazo"]},
+  {"nar": "Manda no mesmo dia. Aí o combinado fica registrado pros dois lados.", "head": "MANDA NO [MESMO DIA]", "emoji": "✉️"},
+  {"nar": "Salva esse prompt pra próxima call.", "head": "SALVA PRA [PRÓXIMA]", "pill": "SALVA", "emoji": "🔖"}
+ ]
+}

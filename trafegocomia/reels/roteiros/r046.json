@@ -1,0 +1,6 @@
+{"slug":"r046-proximo-passo","cenas":[
+ {"nar":"Você abre a conta do cliente e esquece o que ia fazer?","head":"ESQUECEU O [PRÓXIMO PASSO]?","emoji":"🧠","tag":"ROTINA DO GESTOR"},
+ {"nar":"Com vários clientes, a cabeça não guarda tudo. E o dia começa sem rumo.","head":"A CABEÇA NÃO [GUARDA]","emoji":"🌀"},
+ {"nar":"Tenha uma lista só, com uma linha por cliente.","head":"UMA LINHA POR [CLIENTE]","list":["Nome do cliente","Próximo passo","Até quando"]},
+ {"nar":"Ao fechar cada conta, escreva o próximo passo antes de sair.","head":"ESCREVA [ANTES DE SAIR]","emoji":"✍️"},
+ {"nar":"Salva e monta a sua lista na segunda de manhã.","head":"SALVA","pill":"SALVA","emoji":"📌"}]}

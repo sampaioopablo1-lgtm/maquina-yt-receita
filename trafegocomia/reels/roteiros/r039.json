@@ -1,0 +1,8 @@
+{
+ "slug": "r039-curto-prompt-variacoes",
+ "cenas": [
+  {"nar": "Pede variações de anúncio pra IA e vem tudo igual?", "head": "TUDO [IGUAL]?", "emoji": "🤖", "tag": "PROMPT PRONTO"},
+  {"nar": "Pede um ângulo diferente pra cada uma: dor, objeção, resultado e prova.", "head": "UM [ÂNGULO] POR VARIAÇÃO", "list": ["Dor", "Objeção", "Resultado", "Prova"]},
+  {"nar": "Salva esse prompt.", "head": "SALVA", "pill": "SALVA", "emoji": "🔖"}
+ ]
+}
